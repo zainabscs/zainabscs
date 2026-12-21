@@ -1,16 +1,15 @@
 
-<!-- ========== HEADER ========== -->
 
 <div align="center">
 
-# 👋 Hey, I'm Zaina Azam!
+# 👋 Hi, I'm Zaina Azam!
 
-### 🤖 AI / ML Developer | Python Enthusiast | Problem Solver
+### 💻 Full Stack Developer | 🤖 AI/ML Enthusiast | 🗺️ Geospatial Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Artificial+Intelligence;Building+Machine+Learning+Solutions;Turning+Data+Into+Insights" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Applications;Exploring+Artificial+Intelligence;Working+with+Geospatial+Data;Turning+Ideas+Into+Innovative+Solutions" />
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=zainaazam&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=zainabscs&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 </div>
@@ -19,16 +18,14 @@
 
 <!-- ========== ABOUT ME ========== -->
 
-## 🌟 About Me
-
-- 👩‍💻 I'm an aspiring **AI/ML Developer** passionate about intelligent technologies.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🐍 Exploring Python and its powerful ecosystem.
-- 📊 Interested in data analysis, predictive modeling, and deep learning.
-- 🧠 Always learning, experimenting, and building new things.
-- 🚀 My goal is to develop innovative solutions using AI.
-
----
+- 💻 Developing full-stack applications using the MERN stack.
+- 🐍 Working with Python and its powerful frameworks and libraries.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🗺️ Working with geospatial data using GeoPandas and Rasterio.
+- ⚡ Experienced with C++, Java, JavaScript, and TypeScript.
+- 🧩 Passionate about problem-solving and learning new technologies.
+- 🚀 Always looking for opportunities to build meaningful projects
+  and expand my technical skills.
 
 <!-- ========== TECH STACK ========== -->
 
