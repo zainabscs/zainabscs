@@ -32,38 +32,33 @@
 
 <!-- ========== TECH STACK ========== -->
 
-## 🛠️ Technologies & Tools
 
-### 💻 Programming Languages
+## 💻 Languages & Technologies
 
+### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js" />
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts" />
 </p>
 
-### 🤖 AI & Machine Learning
-
+### Full Stack Development (MERN)
 <p>
-  <img src="https://img.shields.io/badge/Machine%20Learning-102A43?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-412991?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-0A192F?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data%20Science-167D9A?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" />
 </p>
 
-### 📚 Libraries & Frameworks
-
+### Python Frameworks & Libraries
 <p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=django,flask,fastapi" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/GeoPandas-4B8B3B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Rasterio-2E7D32?style=for-the-badge" />
 </p>
 
-### ⚙️ Development Tools
-
+### Tools & Platforms
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,docker" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
 </p>
+
 
 ---
 
