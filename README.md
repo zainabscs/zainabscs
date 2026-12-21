@@ -1,6 +1,6 @@
 
 
-<div align="center">
+<div>
 
 # 👋 Hi, I'm Zaina Azam!
 
@@ -9,8 +9,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Applications;Exploring+Artificial+Intelligence;Working+with+Geospatial+Data;Turning+Ideas+Into+Innovative+Solutions" />
 
 </div>
-
----
 
 <!-- ========== ABOUT ME ========== -->
 
